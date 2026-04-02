@@ -156,7 +156,7 @@
     "clsx": "^2.0.0",
     "codemirror": "^6.0.1",
     "katex": "^0.16.0",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.18.1",
     "nanoid": "^5.0.9",
     "prosemirror-virtual-cursor": "^0.4.2",
     "remark-math": "^6.0.0",
